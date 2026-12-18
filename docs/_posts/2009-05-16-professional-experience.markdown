@@ -1,77 +1,90 @@
 ---
 layout: post
 title: "Professional Experience"
+summary: "2009 – present"
 date: 2009-05-16
+redirect_from: /2009/05/16/professional-experience.html
+permalink: /experience/
 ---
 
-## Senior Software Engineer at Fudo
-#### Jul 2025 - Present 
-#### Buenos Aires, Argentina · Remote
-##### Platform Engineering · Infrastructure & DevOps
-Built and maintain scalable platform infrastructure that developers rely on. I focused on monitoring, automation, and reliability—using Prometheus, OpenTelemetry, and Sentry to keep systems healthy. Also developed internal tools and helped teams adopt better practices together.
+## Senior Software Engineer · Fudo
+#### Jul 2025 – Present · Remote
+##### Platform Engineering · Infrastructure
 
-**Skills:** Platform Engineering · Ruby · Prometheus · OpenTelemetry · Software Profiling
+I take care of the platform the rest of the engineering team relies on every day. My focus is monitoring, automation and reliability: I set up metrics, tracing and error reporting with Prometheus, OpenTelemetry and Sentry, and use profiling to find where the system spends its time.
 
-## Senior Software Engineer at Patagonian
-#### May 2022 - Nov 2024 · 2 yrs 7 mos
-#### Buenos Aires, Argentina · Remote
-##### FinTech Company · Backend Software Development
-Led the integration of a third-party CRM system with careful attention to data accuracy and workflow automation. Maintained a high-traffic Ruby on Rails application, keeping transactions secure and reliable. Upgraded dependencies for better security, refactored monolithic code into modular services—which drastically reduced debt and let us move faster. I spent time optimizing database queries and the deployment pipeline, turning report generation from minutes into seconds. Everything was built with GDPR in mind. Loved the cross-functional work with teams in fast-paced Agile cycles.
+Much of my work is cross-project: I help different teams improve performance and track down hard-to-find errors, often going below the application into the Ruby web stack itself: Rack, Puma and Unicorn, how they manage processes, threads and memory, and how that shows up in production.
 
-**Skills:** Ruby on Rails · Ruby · .NET Core · FinTech · Technical Project Leadership
+I also work on infrastructure, running and evolving our services on Kubernetes. Along the way I contribute to open source projects we depend on, and I use AI tools such as Claude Code as part of my daily workflow. I write internal tools too, and work with other teams to agree on shared practices, so that good habits spread without getting in anyone's way.
 
-## Senior Software Engineer at Distillery · Contractor
-#### Jun 2021 - May 2022 · 1 yr
-#### Buenos Aires, Argentina · Remote
-##### FinTech Company · Backend Software Development
-Designed an automated report generation system (Rails, Sidekiq, PostgreSQL) that analysts could configure themselves—cutting manual work by 80%. Optimized it with smart caching and job batching, slashing memory use by 40%. I championed TDD and Agile practices across a remote, global team, which helped us ship without breaking things. One of the best parts: mentoring junior developers and watching them grow alongside the team.
+**Skills:** Platform Engineering · Kubernetes · Ruby · Rack · Puma · Unicorn · Prometheus · OpenTelemetry · Profiling · Open Source · Claude Code
 
-**Skills:** Ruby On Rails · Ruby · Elixir · Technical Project Leadership · FinTech
+## Senior Software Engineer · Patagonian
+#### May 2022 – Nov 2024 · Remote
+##### Fintech · Backend
 
-## Senior Software Engineer at DevBorn · Contractor
-#### Mar 2017 - Feb 2021 · 4 yrs
-#### Buenos Aires, Argentina · Remote
-##### Bioinformatics Data Processing
-Built Ruby tools to help researchers process bioinformatics data more effectively. Worked with a great U.S. team to add visualization features that made data insights easier to understand.
+Developed fintech features and maintained a high-traffic Ruby on Rails application that processes financial transactions, where security and correctness came first and GDPR requirements shaped many decisions. Alongside the Ruby codebase, I also worked on services written in C# and .NET Core. I led the integration with a third-party CRM, paying close attention to data accuracy and to automating workflows that used to be manual.
 
-##### E-Commerce System Development
-Built a secure ticket purchasing system with Stripe Connect. Designed a clean Vue.js checkout flow that made buying tickets frictionless.
+Over time I split parts of the monolith into separate modules and upgraded outdated dependencies, which reduced technical debt and let the team move faster. I tuned database queries, which made report generation noticeably faster, and automated testing and deployment with CircleCI.
 
-##### Application Performance Optimization
-Improved a legacy Java application by optimizing its database layer. I worked across the full stack—backend APIs, frontend UI—whatever the team needed.
+The team was very collaborative. We pair programmed often and worked in short Agile cycles with product and business people, which kept everyone aligned on priorities and the reasons behind them.
 
+**Skills:** Ruby on Rails · Ruby · C# · .NET Core · CircleCI · Pair Programming · Fintech · Technical Leadership
 
-**Skills:** Ruby on Rails · Ruby · Stripe Connect · Vue.js · React.js
+## Senior Software Engineer · Distillery (Contractor)
+#### Jun 2021 – May 2022 · Remote
+##### Fintech · Backend
 
-## Senior Software Engineer at Upstack.co · Contractor
-#### Jun 2020 - Dec 2020 · 7 mos
-#### Buenos Aires, Argentina · Remote
-##### Real-time Data Monitoring
-Built an Elixir/Phoenix backend for real-time solar panel monitoring. Created APIs that reliably talked to hardware, using OTP and circuit-breaker patterns to keep everything stable.
+Designed a reporting system in Rails, Sidekiq and PostgreSQL that analysts could configure on their own, without asking engineering for each new report. That freed both analysts and developers from a lot of repetitive manual work. Later I improved its efficiency with caching and job batching, so large reports could run without putting pressure on memory.
 
-**Skills:** Elixir · JavaScript · Vue.js
+I encouraged TDD and Agile practices in a team spread across several countries, which helped us release often without breaking things. I also mentored junior developers, one of the parts of the job I enjoyed most.
 
-## Senior Software Engineer at WeDidIt · Contractor
-#### Nov 2015 - Mar 2017 · 1 yr 5 mos
-#### New York, United States · Remote
-##### Fullstack Software Development
-Designed features across the full stack (Rails backend, JavaScript frontend) while making sure the user experience stayed smooth. Optimized databases and caching to keep search and payment pages fast. Worked remotely with a strong focus on TDD, pair programming, and clean CI/CD practices. I loved bridging the gap between technical decisions and business goals—making sure features truly solved real problems.
+**Skills:** Ruby on Rails · Ruby · Elixir · Technical Leadership · Fintech
 
-**Skills:** Ruby on Rails · Ruby · React.js · JavaScript
+## Senior Software Engineer · DevBorn (Contractor)
+#### Mar 2017 – Feb 2021 · Remote
+##### Bioinformatics
 
-## Software Developer at Despegar.com
-#### Mar 2012 - Nov 2015 · 3 yrs 9 mos
-#### Buenos Aires, Argentina · On-site
-##### Fullstack Software Development
-Built billing systems (Ruby on Rails) that processed transactions reliably across Latin America. Designed APIs to handle diverse payment gateways. Mentored developers through code reviews and helped teams adopt better practices. Created test automation that made our testing smarter and faster.
+Wrote Ruby tools that helped researchers process bioinformatics data more efficiently. Together with a U.S. team, I added visualizations that made the results easier to read and interpret.
 
-**Skills:** Ruby On Rails · Ruby · JavaScript · MongoDB · Postgres
+##### E-commerce
 
-## Software Developer at Dridco - DeMotores.com 
-#### Nov 2009 - Mar 2012 · 2 yrs 5 mos
-#### Buenos Aires, Argentina · On-site
-##### Fullstack Software Development
-Built web applications in C# and Java, serving 1000+ clients. Migrated legacy .NET services to Java, which made the system easier to maintain and deploy. Worked across the full stack on everything from database design to UI. Balanced full-time work with university studies—a chapter that taught me focus and time management.
+Developed a ticket purchasing system on top of Stripe Connect, with a checkout flow in Vue.js designed to keep the purchase short and clear.
 
-**Skills:** Java · ASP.NET · C# · JavaScript · Spring Framework · MS SQL
+##### Performance
 
+Improved a legacy Java application by optimizing its database layer, and contributed wherever the team needed it, from backend APIs to the user interface.
+
+**Skills:** Ruby on Rails · Ruby · Stripe Connect · Vue.js · React
+
+## Senior Software Engineer · Upstack (Contractor)
+#### Jun 2020 – Dec 2020 · Remote
+##### Real-time Monitoring
+
+Created an Elixir/Phoenix backend to monitor solar panels in real time. Its APIs communicated directly with hardware, so stability mattered: OTP supervision and circuit breakers kept failures isolated and the service running.
+
+**Skills:** Elixir · Phoenix · JavaScript · Vue.js
+
+## Senior Software Engineer · WeDidIt (Contractor)
+#### Nov 2015 – Mar 2017 · Remote, New York
+##### Full Stack
+
+Delivered features end to end, with a Rails backend and a JavaScript frontend, always keeping the user experience in mind. I improved database and caching performance on the search and payment pages. The team worked with TDD, pair programming and continuous integration, and I learned a lot about connecting technical decisions with business goals.
+
+**Skills:** Ruby on Rails · Ruby · React · JavaScript
+
+## Software Developer · Despegar.com
+#### Mar 2012 – Nov 2015 · Buenos Aires
+##### Billing
+
+Developed billing systems in Ruby on Rails that processed transactions across Latin America, and designed APIs to integrate the many payment gateways used in the region. I reviewed code, mentored other developers and wrote automated tests that made the testing process faster and more reliable.
+
+**Skills:** Ruby on Rails · Ruby · JavaScript · MongoDB · PostgreSQL
+
+## Software Developer · Dridco (DeMotores.com)
+#### Nov 2009 – Mar 2012 · Buenos Aires
+##### Full Stack
+
+Worked on web applications in C# and Java used by car dealers and private sellers, from database design to the user interface. I migrated legacy .NET services to Java, which made them easier to maintain and deploy. All of this while finishing university, which taught me a lot about focus and managing my time.
+
+**Skills:** Java · Spring · C# · ASP.NET · JavaScript · SQL Server

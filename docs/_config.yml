@@ -5,14 +5,20 @@ subtitle: |
     Specialized in Ruby and Elixir
 email: pablonahuelgomez@gmail.com
 description: >-
-    Software engineer based in Buenos Aires, Argentina. Specialized in Ruby and Elixir.
-    I build systems that matter. Always open to good conversations about tech, architecture, and what comes next.
+    Software engineer in Buenos Aires. Backend development with Ruby on Rails and Elixir,
+    mostly in fintech, and platform reliability.
 baseurl: ""
 url: "https://pablogomez0.github.io"
 linkedin_username: pablonahuelgomez
 github_username:  pablogomez0
 google_analytics: G-GZ4T5S2EVD
 timezone: America/Argentina/Buenos_Aires
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/og-image.png
+
 plugins:
   - jekyll-feed
   - jekyll-sitemap
@@ -23,6 +29,7 @@ plugins:
   - jekyll-gist
   - jekyll-assets
   - jekyll-remote-theme
+  - jekyll-redirect-from
 
 # exclude:
 #   - .sass-cache/
