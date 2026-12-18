@@ -1,33 +1,39 @@
 ---
 layout: post
 title: "Education"
+summary: "UNQ · UTN · Otto Krause"
 date: 2001-03-15
+redirect_from: /2001/03/15/education.html
+permalink: /education/
 ---
 
-## Master's degree, Information Technology at Universidad Nacional de Quilmes
-#### 2016 - 2026
+## Licenciatura en Informática (B.Sc. in Computer Science) · Universidad Nacional de Quilmes
+#### 2016 – in progress
 
-During this stage, I expanded the way I think about software engineering, connecting academic depth with real-world practice. It helped me strengthen my perspective on architecture, distributed systems, and making technical decisions with long-term impact.
+Studying while working gave me a way to connect academic theory with daily practice. This is where I went back to the fundamentals of computer science: algorithms and complexity, programming language theory, concurrency, and the formal reasoning behind the code we write.
 
-**Activities and societies:** Computer programming
+I studied programming paradigms in depth, using Smalltalk to learn object-oriented programming in its purest form, Haskell for functional programming, and Ruby and Java for object-oriented design in practice. I learned to see each one as a different way of modeling a problem.
 
-**Skills:** Ruby · Java · Haskell · Python · Object-Oriented Programming (OOP) · Functional Programming · Distributed Systems · Erlang
+Other languages served as a way into specific topics. Python was the tool for studying operating systems: processes, scheduling, memory and file systems. Erlang was how I learned concurrency, through the actor model, message passing and fault tolerance, which also opened the door to distributed systems and later led me to Elixir.
 
-## Bachelor's degree, Information Technology at Universidad Tecnológica Nacional
-#### 2007 - 2011
+It changed how I think about software architecture and about technical decisions with long-term impact.
 
-This program gave me a solid foundation in software development, data structures, and analytical thinking—the building blocks for disciplined problem solving. It shaped how I approach work: with focus on quality and practical value.
+**Skills:** Smalltalk · Ruby · Java · Haskell · Python · Erlang · OOP · Functional Programming · Algorithms · Concurrency · Operating Systems · Distributed Systems
 
-**Activities and societies:** Computer programming
+## Tecnicatura en Programación (Associate Degree in Programming) · Universidad Tecnológica Nacional
+#### 2007 – 2011
 
-**Skills:** JavaScript · C# · .NET · Web Development · Data Structures · Operating Systems
+A solid foundation in the core of computer science: software development, data structures, databases, computer networks and operating systems. Relational modeling and SQL became tools I use almost every day, and networking gave me the background to reason about how systems talk to each other.
 
-## Electronics Technician at Escuela Técnica Otto Krause
-#### 2001 - 2006
+More than any single subject, it trained my analytical thinking. It shaped the way I approach problems: carefully, and with an eye on quality and practical value.
 
-This is where my interest in technology began. I learned how logic, systems, and the physical world connect, and built a hands-on mindset that still guides the way I work and learn today.
+**Skills:** JavaScript · C# · .NET · Web Development · Data Structures · Databases · SQL · Computer Networks · Operating Systems
 
-**Activities and societies:** Programming, Electronics, Literature, Computing
+## Electronics Technician · Escuela Técnica Otto Krause
+#### 2001 – 2006
 
-**Skills:** C (Programming Language), Electronics
+Where my interest in technology started, and where I trained as a professional electronics technician. I learned how logic, circuits and the physical world fit together, and wrote my first programs in C.
 
+That low-level foundation shaped my whole career. Understanding what happens close to the hardware is what still pulls me below the application layer today, into processes, memory and the servers that run our code.
+
+**Skills:** C · Electronics

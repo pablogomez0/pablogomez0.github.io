@@ -1,14 +1,20 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: home
 ---
 
+<ul class="post-list">
 {% for post in site.posts %}
-  <h3>{{ post.title }}</h3>
-  <p>{{ post.excerpt }}</p>
-  <h3><a href="{{ post.url }}">click to read further...</a></h3>
-
-  ---
+  <li>
+    <a href="{{ post.url | relative_url }}">
+      <span class="post-title">{{ post.title }}</span>
+      <span class="post-summary">{{ post.summary }}</span>
+    </a>
+  </li>
 {% endfor %}
+  <li>
+    <a href="{{ '/about/' | relative_url }}">
+      <span class="post-title">About</span>
+      <span class="post-summary">Who I am and how I work.</span>
+    </a>
+  </li>
+</ul>
